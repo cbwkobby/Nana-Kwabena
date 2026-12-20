@@ -1,2 +1,2 @@
 # Elite basketball
-a university basketball site
+A University Basketball Team founded and headed by a student 
