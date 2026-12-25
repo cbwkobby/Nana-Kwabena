@@ -1,0 +1,131 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f8ff;
+    color: #333;
+}
+
+/* Header section */
+header {
+    background-color: #1e5bb8;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation links */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+}
+
+/* Home section */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+h2 {
+    color: #1e5bb8;
+}
+
+/* Paragraphs */
+p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Contact form styling */
+form {
+    background-color: white;
+    padding: 25px;
+    max-width: 400px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+/* Input fields */
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+/* Message box */
+textarea {
+    height: 100px;
+}
+
+/* Submit button */
+button {
+    background-color: #1e5bb8;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #16458f;
+}
+
+/* Section spacing */
+section {
+    margin-bottom: 20px;
+}
+
+/* Footer styling */
+footer {
+    background-color: #1e5bb8;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobile screen styling */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    form {
+        width: 90%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+}
+/* Profile picture */
+section img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 15px;
+}
